@@ -117,7 +117,7 @@ class OpenIzi_Plugin {
 		wp_register_style( 'openizi', OPENIZI_URL . 'assets/css/openizi.css', array(), OPENIZI_VERSION );
 		wp_register_script( 'openizi-checkout', OPENIZI_URL . 'assets/js/checkout.js', array( 'jquery' ), OPENIZI_VERSION, true );
 		wp_register_script( 'openizi-blocks', OPENIZI_URL . 'assets/js/blocks.js', array( 'wc-blocks-registry', 'wc-settings', 'wp-element' ), OPENIZI_VERSION, true );
-		wp_register_script( 'openizi-qrcode', OPENIZI_URL . 'assets/js/vendor/qrcode.js', array(), '2.0.4', true );
+		wp_register_script( 'openizi-qrcode', OPENIZI_URL . 'assets/js/qrcode.js', array(), OPENIZI_VERSION, true );
 		wp_register_script( 'openizi-payment', OPENIZI_URL . 'assets/js/payment.js', array( 'openizi-qrcode' ), OPENIZI_VERSION, true );
 	}
 

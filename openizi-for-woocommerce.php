@@ -3,7 +3,7 @@
  * Plugin Name:          OpenIzi Payments for WooCommerce
  * Plugin URI:           https://github.com/IvanBila/openizi-for-woocommerce
  * Description:          Accept M-Pesa, e-Mola, USSD IZI, SmartIZI and service payment references in Mozambique through the Millennium bim OpenIzi API.
- * Version:              1.0.0
+ * Version:              1.0.1
  * Author:               Ivan Bila
  * Author URI:           https://github.com/IvanBila
  * License:              MIT
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OPENIZI_VERSION', '1.0.0' );
+define( 'OPENIZI_VERSION', '1.0.1' );
 define( 'OPENIZI_FILE', __FILE__ );
 define( 'OPENIZI_PATH', plugin_dir_path( __FILE__ ) );
 define( 'OPENIZI_URL', plugin_dir_url( __FILE__ ) );

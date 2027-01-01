@@ -15,17 +15,9 @@
 
 	function drawQrCode() {
 		var box = find( 'qr' );
-		if ( ! box ) {
-			return;
+		if ( box ) {
+			box.appendChild( window.openiziQrCode.createImage( box.dataset.openiziQr, box.dataset.label ) );
 		}
-		var code = window.qrcode( 0, 'M' );
-		code.addData( box.dataset.openiziQr );
-		code.make();
-
-		var image = document.createElement( 'img' );
-		image.src = code.createDataURL( 8, 32 );
-		image.alt = box.dataset.label;
-		box.appendChild( image );
 	}
 
 	function show( view ) {

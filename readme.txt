@@ -4,7 +4,7 @@ Tags: woocommerce, mozambique, mpesa, emola, payments
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: MIT
 License URI: https://opensource.org/license/mit
 
@@ -27,6 +27,9 @@ The plugin sends payment data to the OpenIzi API of Millennium bim (millenniumbi
 3. Test each payment option in the sandbox before you switch to production.
 
 == Changelog ==
+
+= 1.0.1 =
+* The SmartIZI QR code is drawn by the plugin itself, without a third-party library.
 
 = 1.0.0 =
 * First version.

@@ -24,6 +24,7 @@ jobs:
       - run: composer lint
       - name: Check the JavaScript syntax
         run: for f in assets/js/*.js; do node --check "$f"; done
+      - run: node --test tests/qrcode.test.js
 
   test:
     runs-on: ubuntu-latest
