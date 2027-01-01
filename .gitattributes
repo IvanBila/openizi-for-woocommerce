@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.mo binary
+*.png binary
+
+# Left out of the installable ZIP.
+/.editorconfig export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/CONTRIBUTING.md export-ignore
+/README.md export-ignore
+/SECURITY.md export-ignore
+/composer.json export-ignore
+/docs export-ignore
+/phpcs.xml.dist export-ignore
+/phpunit.xml.dist export-ignore
+/tests export-ignore

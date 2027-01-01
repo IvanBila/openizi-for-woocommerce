@@ -1,0 +1,523 @@
+# Copyright (C) 2027 Ivan Bila
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2027-01-01T08:35:56+00:00\n"
+"Project-Id-Version: OpenIzi Payments for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/IvanBila/openizi-for-woocommerce/issues\n"
+"X-Domain: openizi-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: openizi-for-woocommerce.php:3
+msgid "OpenIzi Payments for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: openizi-for-woocommerce.php:4
+msgid "https://github.com/IvanBila/openizi-for-woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: openizi-for-woocommerce.php:5
+msgid "Accept M-Pesa, e-Mola, USSD IZI, SmartIZI and service payment references in Mozambique through the Millennium bim OpenIzi API."
+msgstr ""
+
+#. Author of the plugin
+#: openizi-for-woocommerce.php:7
+msgid "Ivan Bila"
+msgstr ""
+
+#. Author URI of the plugin
+#: openizi-for-woocommerce.php:8
+msgid "https://github.com/IvanBila"
+msgstr ""
+
+#: includes/class-openizi-admin.php:34
+msgid "Settings"
+msgstr ""
+
+#: includes/class-openizi-admin.php:49
+msgid "Check the OpenIzi payment now"
+msgstr ""
+
+#: includes/class-openizi-admin.php:52
+msgid "Mark OpenIzi payments as reviewed"
+msgstr ""
+
+#. translators: %s: user login.
+#: includes/class-openizi-admin.php:82
+#, php-format
+msgid "OpenIzi: payments marked as reviewed by %s."
+msgstr ""
+
+#: includes/class-openizi-admin.php:102
+msgid "OpenIzi: these orders have a payment that needs your attention. See their notes."
+msgstr ""
+
+#: includes/class-openizi-blocks.php:70
+#: templates/openizi/header.php:14
+msgid "Pay with"
+msgstr ""
+
+#: includes/class-openizi-blocks.php:71
+#: templates/openizi/widget.php:46
+msgid "Phone number"
+msgstr ""
+
+#. translators: %s: payment option.
+#: includes/class-openizi-blocks.php:73
+#: includes/class-openizi-gateway.php:255
+#, php-format
+msgid "Please enter a valid phone number for %s, with 9 digits."
+msgstr ""
+
+#: includes/class-openizi-exception.php:96
+msgid "A payment request was sent to this number less than a minute ago. Please wait 60 seconds and try again."
+msgstr ""
+
+#: includes/class-openizi-exception.php:98
+msgid "This payment option is not available. Please choose another one."
+msgstr ""
+
+#: includes/class-openizi-exception.php:100
+msgid "The amount is below the minimum allowed for this payment option."
+msgstr ""
+
+#: includes/class-openizi-exception.php:102
+msgid "The amount is above the maximum allowed for this payment option."
+msgstr ""
+
+#: includes/class-openizi-exception.php:105
+msgid "The payment request could not be sent. Please try again or choose another payment option."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:20
+msgid "OpenIzi (Millennium bim)"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:21
+msgid "M-Pesa, e-Mola, USSD IZI, SmartIZI and service payment references through the Millennium bim OpenIzi API."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:43
+msgid "Enable"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:45
+msgid "Enable OpenIzi payments"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:49
+msgid "Title"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:51
+msgid "Pay with Millennium bim"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:52
+msgid "Name of the payment method at checkout."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:55
+msgid "Description"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:58
+msgid "Optional text above the payment options."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:61
+#: templates/openizi/widget.php:24
+msgid "Payment options"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:66
+msgid "Select only the options in your contract with the bank."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:69
+msgid "Logo URL"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:72
+msgid "White version of the official Millennium bim logo, supplied by the bank. Leave empty to show the name as text."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:75
+msgid "Connection"
+msgstr ""
+
+#. translators: %s: URL.
+#: includes/class-openizi-gateway.php:78
+#, php-format
+msgid "The bank sends payment notifications to %s. The site must be reachable from the internet over HTTPS."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:81
+msgid "Environment"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:85
+msgid "Sandbox (test)"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:86
+msgid "Production (real money)"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:89
+msgid "Sandbox subscription key"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:90
+msgid "Sandbox contract code"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:92
+msgid "Sandbox simulator"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:94
+msgid "Simulate payments in the sandbox"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:96
+msgid "The order total decides the result: 250 or 500 fails, 300 or 400 is rejected and any other amount is paid."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:98
+msgid "Production subscription key"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:99
+msgid "Production contract code"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:101
+msgid "Production URL"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:104
+msgid "The integration manual does not state this address. Confirm it with the bank before going live."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:107
+msgid "Service payment references"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:111
+#: templates/openizi/email-reference-plain.php:14
+#: templates/openizi/email-reference.php:16
+#: templates/openizi/panel.php:29
+msgid "Entity"
+msgstr ""
+
+#: includes/class-openizi-gateway.php:114
+msgid "5 characters, given by the bank. References are only offered when it is filled in."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:118
+msgid "Days to pay"
+msgstr ""
+
+#. translators: %s: constant name.
+#: includes/class-openizi-gateway.php:147
+#, php-format
+msgid "Set by %s in wp-config.php. This field is ignored."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:181
+msgid "OpenIzi only accepts meticais (MZN). It is hidden at checkout because the shop uses another currency."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:244
+msgid "Please choose a payment option."
+msgstr ""
+
+#: includes/class-openizi-gateway.php:284
+msgid "OpenIzi: awaiting payment of the reference."
+msgstr ""
+
+#: includes/class-openizi-methods.php:29
+msgid "Referência IZI"
+msgstr ""
+
+#: includes/class-openizi-methods.php:31
+msgid "The payment confirmation request will be sent to the IZI account of this number."
+msgstr ""
+
+#: includes/class-openizi-methods.php:36
+msgid "QRCode SmartIZI"
+msgstr ""
+
+#: includes/class-openizi-methods.php:38
+msgid "After placing the order, scan the QR code with the SmartIZI app."
+msgstr ""
+
+#: includes/class-openizi-methods.php:43
+msgid "M-Pesa"
+msgstr ""
+
+#: includes/class-openizi-methods.php:45
+msgid "The payment confirmation request will be sent to the M-Pesa account of this number."
+msgstr ""
+
+#: includes/class-openizi-methods.php:50
+msgid "e-Mola"
+msgstr ""
+
+#: includes/class-openizi-methods.php:52
+msgid "The payment confirmation request will be sent to the e-Mola account of this number."
+msgstr ""
+
+#: includes/class-openizi-methods.php:57
+msgid "Pagamento de Serviços"
+msgstr ""
+
+#: includes/class-openizi-methods.php:59
+msgid "After placing the order, you receive an entity and a reference to pay at an ATM or in your banking app."
+msgstr ""
+
+#: includes/class-openizi-payments.php:38
+msgid "This payment is already being processed. Please wait a moment."
+msgstr ""
+
+#: includes/class-openizi-payments.php:98
+msgid "This payment method is temporarily unavailable. Please choose another one."
+msgstr ""
+
+#. translators: %d: number of seconds.
+#: includes/class-openizi-payments.php:116
+#, php-format
+msgid "A payment request was just sent to this number. Please try again in %d seconds."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/class-openizi-payments.php:164
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#. translators: 1: payment option, 2: operation number.
+#: includes/class-openizi-payments.php:187
+#, php-format
+msgid "OpenIzi: the bank did not confirm whether it received the %1$s request (operation %2$s). The customer may have been charged. Check with the bank before asking for another payment."
+msgstr ""
+
+#. translators: 1: payment option, 2: error code, 3: error message.
+#: includes/class-openizi-payments.php:203
+#, php-format
+msgid "OpenIzi: the %1$s request was refused. [%2$s] %3$s"
+msgstr ""
+
+#. translators: 1: payment option, 2: operation number, 3: masked phone number.
+#: includes/class-openizi-payments.php:213
+#, php-format
+msgid "OpenIzi: %1$s payment requested (operation %2$s). %3$s"
+msgstr ""
+
+#. translators: %s: operation number.
+#: includes/class-openizi-payments.php:296
+#, php-format
+msgid "OpenIzi: the bank reports operation %s as paid, but with a different amount or payment option. The order was not completed. Check it with the bank."
+msgstr ""
+
+#: includes/class-openizi-payments.php:300
+msgid "the request expired"
+msgstr ""
+
+#: includes/class-openizi-payments.php:301
+msgid "the payment was declined"
+msgstr ""
+
+#: includes/class-openizi-payments.php:302
+msgid "there was an error at the payment service"
+msgstr ""
+
+#. translators: 1: operation number, 2: reason.
+#: includes/class-openizi-payments.php:306
+#, php-format
+msgid "OpenIzi: operation %1$s was not paid: %2$s."
+msgstr ""
+
+#. translators: %s: operation number.
+#: includes/class-openizi-payments.php:309
+#, php-format
+msgid "OpenIzi: operation %s was cancelled at the bank."
+msgstr ""
+
+#. translators: %s: operation number.
+#: includes/class-openizi-payments.php:335
+#, php-format
+msgid "OpenIzi: operation %s was also paid, but this order had already been paid. Refund the duplicate payment with the bank."
+msgstr ""
+
+#. translators: 1: operation number, 2: amount.
+#: includes/class-openizi-payments.php:341
+#, php-format
+msgid "OpenIzi: operation %1$s was paid with %2$s MZN, but the order total has changed since."
+msgstr ""
+
+#. translators: 1: payment option, 2: operation number.
+#: includes/class-openizi-payments.php:345
+#, php-format
+msgid "OpenIzi: %1$s payment confirmed by the bank (operation %2$s)."
+msgstr ""
+
+#. translators: %s: operation number.
+#: includes/class-openizi-payments.php:513
+#, php-format
+msgid "OpenIzi: the reference of operation %s expired without being paid."
+msgstr ""
+
+#. translators: %s: operation number.
+#: includes/class-openizi-payments.php:522
+#, php-format
+msgid "OpenIzi: the bank has not given a final result for operation %s. Check it with the bank."
+msgstr ""
+
+#: includes/class-openizi-payments.php:563
+msgid "This order is being processed. Try again in a moment."
+msgstr ""
+
+#: includes/class-openizi-payments.php:569
+msgid "This payment cannot be refunded through OpenIzi."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-openizi-payments.php:575
+#, php-format
+msgid "OpenIzi only refunds the full amount of a payment (%s MZN). Make partial refunds manually."
+msgstr ""
+
+#: includes/class-openizi-payments.php:598
+msgid "The OpenIzi credentials for this payment are missing."
+msgstr ""
+
+#. translators: 1: operation number, 2: user login.
+#: includes/class-openizi-payments.php:634
+#, php-format
+msgid "OpenIzi: refund of operation %1$s requested by %2$s."
+msgstr ""
+
+#: includes/class-openizi-payments.php:643
+msgid "The bank cancelled the payment without refunding it. Contact the bank."
+msgstr ""
+
+#: includes/class-openizi-payments.php:673
+msgid "Refund confirmed by OpenIzi"
+msgstr ""
+
+#: includes/class-openizi-payments.php:678
+msgid "OpenIzi: the bank confirmed the refund. Restock the products manually if needed."
+msgstr ""
+
+#: includes/class-openizi-payments.php:681
+msgid "OpenIzi: the bank cancelled the payment without refunding it. Contact the bank."
+msgstr ""
+
+#: includes/class-openizi-payments.php:684
+msgid "OpenIzi: the refund request did not reach the bank. The payment was not refunded. Try again."
+msgstr ""
+
+#: includes/class-openizi-payments.php:688
+msgid "OpenIzi: the refund is still pending at the bank. Check it with the bank."
+msgstr ""
+
+#: includes/class-openizi-payments.php:718
+msgid "The bank received the refund request but has not finished it. Do not repeat it: the order is marked as refunded automatically once the bank confirms."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:301
+msgid "The payment was not completed."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:312
+msgid "Payment confirmed. Thank you!"
+msgstr ""
+
+#: includes/class-openizi-plugin.php:321
+msgid "The request expired before it was confirmed."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:322
+msgid "The payment was declined. Check your balance and try again."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:323
+msgid "There was an error at the payment service. Please try again later."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:335
+#: templates/openizi/email-reference-plain.php:13
+#: templates/openizi/email-reference.php:14
+msgid "Use these details to pay at an ATM or in your banking app."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:338
+msgid "We could not confirm whether the payment request was sent."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:339
+msgid "If you approved a request on your phone, do not pay again. We will check the payment and update your order."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:341
+msgid "Scan the QR code with the SmartIZI app to pay."
+msgstr ""
+
+#: includes/class-openizi-plugin.php:343
+msgid "The payment confirmation request was sent successfully."
+msgstr ""
+
+#. translators: %s: masked phone number.
+#: includes/class-openizi-plugin.php:345
+#, php-format
+msgid "Check the phone %s and enter your PIN to confirm."
+msgstr ""
+
+#: templates/openizi/email-reference-plain.php:15
+#: templates/openizi/email-reference.php:17
+#: templates/openizi/panel.php:31
+msgid "Reference"
+msgstr ""
+
+#: templates/openizi/email-reference-plain.php:16
+#: templates/openizi/email-reference.php:18
+#: templates/openizi/panel.php:33
+msgid "Amount"
+msgstr ""
+
+#: templates/openizi/email-reference-plain.php:17
+#: templates/openizi/email-reference.php:19
+#: templates/openizi/panel.php:35
+msgid "Pay by"
+msgstr ""
+
+#: templates/openizi/email-reference.php:13
+msgid "How to pay"
+msgstr ""
+
+#: templates/openizi/panel.php:26
+msgid "QR code for payment"
+msgstr ""
+
+#: templates/openizi/panel.php:48
+msgid "Waiting for confirmation…"
+msgstr ""
+
+#: templates/openizi/panel.php:49
+msgid "Try again or pay another way"
+msgstr ""
+
+#: templates/openizi/panel.php:50
+msgid "Reload this page to see whether the payment was confirmed."
+msgstr ""

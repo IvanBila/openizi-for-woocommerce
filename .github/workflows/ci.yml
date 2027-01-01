@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+          coverage: none
+      - run: composer install --no-interaction --no-progress
+      - run: composer lint
+      - name: Check the JavaScript syntax
+        run: for f in assets/js/*.js; do node --check "$f"; done
+
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ["7.4", "8.3", "8.5"]
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: wptest
+          MYSQL_USER: wp
+          MYSQL_PASSWORD: wp
+          MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uwp -pwp"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=20
+    env:
+      WP_CORE_DIR: ${{ github.workspace }}/../wordpress
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mysqli
+          coverage: none
+      - run: composer install --no-interaction --no-progress
+      - name: Download WordPress and WooCommerce
+        run: |
+          curl -fsSL https://wordpress.org/latest.tar.gz | tar -xz -C "$(dirname "$WP_CORE_DIR")"
+          curl -fsSL -o "$RUNNER_TEMP/woocommerce.zip" https://downloads.wordpress.org/plugin/woocommerce.latest-stable.zip
+          unzip -q "$RUNNER_TEMP/woocommerce.zip" -d "$WP_CORE_DIR/wp-content/plugins"
+      - run: composer test
