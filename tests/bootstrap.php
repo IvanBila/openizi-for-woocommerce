@@ -34,5 +34,9 @@ tests_add_filter(
 );
 
 require_once $wp_phpunit . '/includes/bootstrap.php';
+
+// The test library lists this folder, which a new WordPress does not have.
+wp_mkdir_p( wp_upload_dir()['basedir'] );
+
 require_once __DIR__ . '/class-fake-bank.php';
 require_once __DIR__ . '/class-openizi-testcase.php';
