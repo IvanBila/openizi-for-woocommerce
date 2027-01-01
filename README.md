@@ -39,15 +39,20 @@ It works with the classic and the block checkout, in Portuguese and English.
 
 ## Settings
 
-| Setting             | Notes                                                                                            |
-| ------------------- | ------------------------------------------------------------------------------------------------ |
-| Payment options     | Service payment references also need an entity                                                   |
-| Logo URL            | White version of the bank's official logo. The name is shown as text if empty                    |
-| Sandbox simulator   | The order total sets the result: 250 or 500 fails, 300 or 400 is rejected, anything else is paid |
-| Production URL      | The bank's manual does not state it. Confirm it with the bank before going live                  |
-| Entity, days to pay | The 5-character entity assigned by the bank, and how long a reference stays valid                |
+Everything is set in WordPress, under **WooCommerce → Settings → Payments → OpenIzi**. No code is needed.
 
-To keep the credentials out of the database, define them in `wp-config.php`:
+| Setting                         | Notes                                                                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Subscription key, contract code | Issued by the bank, with separate fields for the sandbox and production                          |
+| Payment options                 | Service payment references also need an entity                                                   |
+| Logo URL                        | White version of the bank's official logo. The name is shown as text if empty                    |
+| Sandbox simulator               | The order total sets the result: 250 or 500 fails, 300 or 400 is rejected, anything else is paid |
+| Production URL                  | The bank's manual does not state it. Confirm it with the bank before going live                  |
+| Entity, days to pay             | The 5-character entity assigned by the bank, and how long a reference stays valid                |
+
+### Optional: credentials in `wp-config.php`
+
+Developers who prefer to keep the credentials out of the database can define any of these constants. Each one replaces its field in the settings.
 
 ```php
 define( 'OPENIZI_SANDBOX_SUBSCRIPTION_KEY', 'your-key' );
