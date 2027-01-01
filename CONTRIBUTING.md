@@ -28,6 +28,8 @@ composer test
 
 ## Translations
 
+Keep `README.md` and `README.pt.md` in step.
+
 The source text is in English. After changing it, update the files in `languages/` with [WP-CLI](https://wp-cli.org):
 
 ```bash

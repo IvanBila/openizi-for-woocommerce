@@ -1,5 +1,7 @@
 # OpenIzi Payments for WooCommerce
 
+**English** | [Português](README.pt.md)
+
 [![CI](https://github.com/IvanBila/openizi-for-woocommerce/actions/workflows/ci.yml/badge.svg)](https://github.com/IvanBila/openizi-for-woocommerce/actions/workflows/ci.yml)
 
 WooCommerce payments in Mozambique through the Millennium bim [OpenIzi API](https://github.com/IvanBila/openizi).
