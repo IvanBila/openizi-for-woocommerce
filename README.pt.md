@@ -33,7 +33,7 @@ Funciona com o checkout clássico e com o checkout de blocos, em português e in
 
 ## Instalação
 
-1. No GitHub, escolha **Code → Download ZIP**.
+1. Descarregue o ficheiro [openizi-for-woocommerce.zip](https://github.com/IvanBila/openizi-for-woocommerce/releases/latest/download/openizi-for-woocommerce.zip) da versão mais recente.
 2. No WordPress, vá a **Plugins → Adicionar → Carregar plugin**, carregue o ZIP e active o plugin.
 3. Vá a **WooCommerce → Configurações → Pagamentos → OpenIzi** e introduza a chave de subscrição e o código de contrato da sandbox.
 4. Seleccione apenas as opções de pagamento previstas no seu contrato.
